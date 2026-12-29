@@ -1,0 +1,19 @@
+{
+  "name": "Data Career Hub",
+  "short_name": "Data Career",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f5ef",
+  "theme_color": "#102e3a",
+  "description": "Learn data engineering and business intelligence",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
